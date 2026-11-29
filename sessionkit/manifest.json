@@ -1,0 +1,9 @@
+{
+  "name": "REPOSessionKit",
+  "version_number": "0.1.0",
+  "website_url": "",
+  "description": "Late join (vao giua van) + checkpoint (luu dau moi man, that bai thi choi lai man do). Host-side.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

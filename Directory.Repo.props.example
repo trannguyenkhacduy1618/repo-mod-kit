@@ -1,0 +1,25 @@
+<!--
+  File cấu hình RIÊNG CHO TỪNG MÁY (đừng commit lên git - chứa đường dẫn cá nhân).
+  Đặt file này ở thư mục CHA của tất cả project mod, ví dụ:
+    My Projects\My REPO Projects\Directory.Repo.props
+    My Projects\My REPO Projects\ProjectA\ProjectA.csproj
+  SDK tự tìm file gần nhất đi ngược lên trên.
+
+  Đổi tên thành: Directory.Repo.props
+-->
+
+<Project>
+  <PropertyGroup>
+    <!-- Đường dẫn tới thư mục cài R.E.P.O. (nơi có REPO.exe) -->
+    <GameDirectory>C:\Program Files (x86)\Steam\steamapps\common\REPO\</GameDirectory>
+
+    <!-- Tên profile trong mod manager dùng để test -->
+    <ProfileName>Mod Dev</ProfileName>
+
+    <!-- r2modman (Windows). Gale: $(AppData)\com.kesomannen.gale\repo\profiles\$(ProfileName)\BepInEx -->
+    <BepInExDirectory>$(AppData)\r2modmanPlus-local\REPO\profiles\$(ProfileName)\BepInEx</BepInExDirectory>
+
+    <!-- Để IDE chạy game kèm BepInEx -->
+    <StartArguments>--doorstop-enable true --doorstop-target "$(BepInExDirectory)\core\BepInEx.Preloader.dll"</StartArguments>
+  </PropertyGroup>
+</Project>

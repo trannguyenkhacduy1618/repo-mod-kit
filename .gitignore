@@ -1,0 +1,24 @@
+# build output
+bin/
+obj/
+dist/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# local config (đường dẫn game / profile mod manager trên máy từng người)
+Directory.Repo.props

@@ -1,0 +1,9 @@
+{
+  "name": "REPOInfoKit",
+  "version_number": "0.1.0",
+  "website_url": "",
+  "description": "Giam hao nang luong, trao buff cap 1 khi vao lobby, thong bao quai spawn/chet/hoi sinh va bar ky nang quai tren HUD.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
