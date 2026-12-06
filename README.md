@@ -19,6 +19,8 @@ bạn bè cài bằng 1 click và chơi cùng bạn qua Steam.
 | `sessionkit/` | Project **REPO SessionKit**: F7 late join + F8 checkpoint (host-side) — build thành công |
 | `tools/pack-thunderstore.ps1` | Build Release + đóng gói `.zip` chuẩn Thunderstore |
 | `tools/install-local.ps1` | Chép mod vào `BepInEx/plugins` để test nhanh |
+| `tools/toggle-mods.ps1` | **Bật/tắt toàn bộ mod** bằng 1 lệnh (để chơi vanilla với người khác) |
+| `TAT-MOD-CHOI-VANILLA.md` | Cách gỡ mod để chơi với nhóm không mod — 3 cách, và cái gì thật sự gây kick |
 | `Directory.Repo.props.example` | Cấu hình đường dẫn game / profile mod manager cho từng máy |
 
 ## Bắt đầu trong 5 phút
